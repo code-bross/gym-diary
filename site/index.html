@@ -153,10 +153,10 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 
   <section class="section">
     <div class="routine">
-      <h3>오늘 루틴 — 상체</h3>
-      <p class="sub">약 60분 · 12월 3일 하체 개인 운동 이후 상체 중심 · 항목을 누르면 자세가 열립니다</p>
+      <h3>오늘 루틴 — 하체</h3>
+      <p class="sub">약 60분 · 12월 15일 상체 개인 운동 이후 하체 중심 · 항목을 누르면 자세가 열립니다</p>
       <ol id="routineList"></ol>
-      <p class="sub" style="margin:14px 0 0">시간이 없으면 1 · 2 · 3번만 해도 35분 안에 끝나요. 상체는 오랜만이라 첫 세트는 몸 푸는 느낌으로 가볍게, 무게가 버거우면 한 단계 낮춰서 해도 돼요. 3세트 모두 목표 횟수를 RIR 2회 정도 남기고 끝내면 다음엔 2.5kg 증량이 기준이고, 풀업은 보조 5kg 낮추기가 기준입니다.</p>
+      <p class="sub" style="margin:14px 0 0">시간이 없으면 1 · 2 · 3번만 해도 35분 안에 끝나요. 힙 쓰러스트 머신과 라잉 레그컬 머신은 처음이라 첫 세트는 가볍게 시작해 RIR 2회 정도 남는 무게로 맞추세요. 3세트 모두 목표 횟수를 RIR 2회 정도 남기고 끝내면 다음엔 2.5kg 증량이 기준입니다.</p>
     </div>
   </section>
 
@@ -369,7 +369,7 @@ const EX=[
 {id:"sit-up",name:"윗몸일으키기",part:"코어",target:"복직근 · 고관절 굴곡근",equip:"맨몸 · 매트",record:"15회 × 3세트",date:"개인 운동 기록",history:"11월 16일 · 12월 3일 수행",coach:"",steps:["무릎을 약 90도로 굽히고 발바닥을 바닥에 붙인 채 눕는다.","팔을 가슴 앞에 교차하거나 손끝을 귀 옆에 둔다.","숨을 내쉬며 머리와 어깨부터 말아 올려 상체를 세운다.","척추를 한 마디씩 내리듯 천천히 돌아온다."],warn:"목 뒤로 손을 깍지 끼고 목을 당기지 마세요. 허리 통증이 있으면 크런치로 바꾸는 게 좋아요."}
 ];
 const NOPHOTO=new Set(["cable-lat"]);
-const ROUTINE=[["bench","30kg × 12회 × 3세트 · 휴식 90초"],["machine-shoulder","30kg × 10회 × 3세트 · 휴식 90초"],["onearm-cable-row","20kg × 15회 × 3세트 · 휴식 60~90초"],["assist-pullup","보조 49kg × 10~12회 × 3세트 · 휴식 90초"],["curl","10kg × 15회 × 3세트 · 휴식 60초"],["sit-up","15회 × 3세트 · 마무리"]];
+const ROUTINE=[["goblet-squat","20kg × 15회 × 3세트 · 휴식 90초"],["hip-thrust","플레이트 로드 머신 · 15회 × 3세트 · 휴식 90초"],["leg-ext","30kg × 15회 × 3세트 · 휴식 60초"],["lying-leg-curl","머신 · 15회 × 3세트 · 휴식 60초"],["cable-reverse-lunge","15kg × 15회 × 3세트 · 휴식 60초"]];
 const parts=["전체","가슴","등","어깨","팔","하체","둔근","코어"];
 let cur="전체", q="";
 const cardsEl=document.getElementById('cards'), countEl=document.getElementById('count'), chipsEl=document.getElementById('chips');
